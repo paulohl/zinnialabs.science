@@ -1,200 +1,453 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zinnia Labs Knowledge Base — notes, arguments, models, and technical essays.">
-  <title>Knowledge Base — Zinnia Labs</title>
-  
-  <link rel="icon" href="assets/images/zfavicon.ico">
-  <link rel="stylesheet" href="assets/css/zinnia-labs.css">
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title>Knowledge Base — Zinnia Labs</title>
+	
+	<link rel="shortcut icon" href="/assets/images/zfavicon.ico?kb=20260830">
+	<link rel="icon" type="image/x-icon" href="/assets/images/zfavicon.ico?kb=20260830">
+	
+	<link rel="stylesheet" href="/assets/css/zinnia-labs.css">
+	
+	<style>	/* Local repair for the Knowledge Base page */
+	
+.hero {
+	padding: clamp(36px, 5vw, 72px);
+	}
 
-  <link rel="stylesheet" href="assets/css/zinnia-labs.css">
+.kb-section,
+.content-bubble {
+	padding: clamp(32px, 4vw, 64px);
+	}
+	
+.hero,
+.kb-section,
+.content-bubble {
+	min-width: 0;
+	max-width: 100%;
+	}
+	
+	</style>
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <script>
-    window.MathJax = {
-      tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']],
-        displayMath: [['$$', '$$'], ['\\[', '\\]']]
-      }
-    };
-  </script>
-  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;
+		500;
+		600;
+		700&family=Space+Grotesk:wght@400;
+		500;
+		600;
+		700&display=swap" 
+		rel="stylesheet">
+	
+	<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+	</script>
+	
+	<script> window.MathJax = {
+			tex: {
+				inlineMath: [['$', '$'], ['\\(', '\\)']],
+				displayMath: [['$$', '$$'], ['\\[', '\\]']]
+				}
+			};
+	</script>
+
 </head>
 
 <body>
-  <div class="site-shell">
+	<div class="site-shell">
+		<header class="site-header surface-pill">
+			<a class="wordmark" href="index.html" aria-label="Zinnia Labs home">
+				<span class="wordmark-main">ZINNIA</span>
+				<span class="wordmark-sub">LABS</span>
+			</a>
+			
+			<nav class="site-nav" aria-label="Primary navigation">
+				<a href="index.html">Home</a>
+				<a href="bike-journey.html">The Journey</a>
+				<a href="manifesto.html">Manifesto</a>
+				<a href="author.html">Author</a>
+				<a href="bike-blog.html" 
+					class="active" 
+					aria-current="page">Knowledge Base</a>
+				<a href="about.html">About</a>
+      			</nav>       
+    		</header>
+  	</div>
+  	
+	<main>
+	
+		<section class="hero bubble">
+			<div class="eyebrow">ZINNIA LABS / KNOWLEDGE BASE</div>
+			<div class="hero-grid">
+				<h1>Notes.<br>
+				Models.</h1><br>
+				
+					<p>Arguments that survive contact.</p>
+        		</div>
+        	</section>
 
-    <header class="site-header surface-pill">
-      <a class="wordmark" href="index.html" aria-label="Zinnia Labs home">
-        <span class="wordmark-main">ZINNIA</span>
-        <span class="wordmark-sub">LABS</span>
-      </a>
+     		<section class="hero bubble">
+ 
+	          	<p>A working knowledge base for technical arguments, architecture notes,
+	          	mathematical models, research fragments, and longer-form essays.
+	          	</p>
+          	
+          	<div class="hero-index" aria-hidden="true">KB</div>
 
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="bike-blog.html" class="active" aria-current="page">Knowledge Base</a>
-        <a href="bike-journey.html">The Journey</a>
-      </nav>
-    </header>
+      		</section>
+      		
+      		<section class="bubble kb-section">
+      		
+      			<div class="section-heading kb-heading"><br>
+      			<div class="section-marker">01 / AI SYSTEMS</div>
+          			<h2>Taxonomy, architecture,<br>and deployment fallacies.</h2>
+          		</div>
+          		
+          		<div class="kb-grid">
+          		<br><hr>
+          		
+        
+            <! ----------   Article separator   ---------- >
+      
+        AI-when-simplification-becomes-ontology.html
+        
+        
+          <br>
 
-    <main>
+          <article class="kb-card">
+          	<div class="kb-media">
+            		<a href="AI-when-simplification-becomes-ontology.html">
+            			<img border="0" 
+            				alt="AI Taxonomy Fallacy poster" 
+            				src="assets/images/AI-when-simplification-becomes-ontology-card.jpg" 
+            				width="500">
+            		</a>
+            	</div>
 
-      <section class="hero-card bubble kb-hero">
-        <div class="eyebrow">ZINNIA LABS / KNOWLEDGE BASE</div>
 
-        <h1>
-          Notes.<br>
-          Models.<br>
-          <span class="soft">Arguments that survive contact.</span>
-        </h1>
+            	<div class="kb-card-body"><br>
+            	<div class="kb-meta">SEPTEMBER 2015 / AI SYSTEMS</div>
+            		<h3>When simplification becomes ontology</h3>
+            			<p> AI diagrams are supposed to simplify complexity. 
+          			
+              			</p>
+              		
+              			<p> But arrows, ladders, nested circles, and “evolution” timelines do more than organize terms —              			 
+              			</p>
+              		
+              			<p>they make claims about how those terms relate..  
+.
+              			</p>
+              			
+              			<p> The question is not only whether the labels are correct.  
+              			</p>
+              			
+              			<p class="math-note">
+              			It is what false mental model a competent novice is likely to retain. 
+              			 </p><br>
+              			
+              		<a href="AI-Beyond-Best-Tools-Assessment.html"class="card-link">
+              			<br>Read note <span>↗</span>
+              		</a><br>
+            	</div>
+          
+          </article>
+          <br><hr>
+        
+        
+        
+        
+        
+        
+        
+          <! ----------   Article separator   ---------- >
+          <br>
 
-        <div class="hero-bottom">
-          <p class="lede">
-            A working knowledge base for technical arguments, architecture notes,
-            mathematical models, research fragments, and longer-form essays.
-          </p>
+          <article class="kb-card">
+          	<div class="kb-media">
+            		<a href="AI-Beyond-Best-Tools-Assessment.html">
+            			<img border="0" 
+            				alt="AI Taxonomy Fallacy poster" 
+            				src="assets/images/AI-beyond_best_for_knowledge_base_card.jpg" 
+            				width="500">
+            		</a>
+            	</div>
 
-          <div class="hero-index" aria-hidden="true">KB</div>
+
+            	<div class="kb-card-body"><br>
+            	<div class="kb-meta">SEPTEMBER 2015 / AI SYSTEMS</div>
+            		<h3>ChatGPT vs Grok vs Gemini vs Claude vs Perplexity "Best for" charts desmistified</h3>
+            			<p> It's mathematically incoherent. 
+            			"Best for creative content" has no task, no H, no L, no version, no date. 
+            			A model that scores 9 for coding, scores 2 for image gen. (same logo, opposite out come.)
+              			</p>
+              		
+              			<p> Claim: Tools can be totally ordered by marketing label. <br>
+              			Result: Information loss, apophenia, decision paralysis. <br>
+              			This page kills that chart.
+
+              			</p>
+              		
+              			<p>We tested 8 publicly available GenAI tools:  
+              			ChatGPT, Grok, Gemini, Claude, Perplexity, Meta AI, Mistral, DeepSeek...
+              			</p>
+              			
+              			<p> ... on 6 tasks with the same source set. 
+              			 Scores are task-based, not brand rankings. 
+              			</p>
+              			
+              			<p class="math-note">
+              			 TOn the page link you use the row relevant to your work (not the column). 
+              			 Click on the link below to find the task-based Scores 
+              			 (and <strong>the scores are not brand rankings</strong>.)> 
+              			 </p><br>
+              			
+              		<a href="AI-Beyond-Best-Tools-Assessment.html"class="card-link">
+              			<br>Read note <span>↗</span>
+              		</a><br>
+            	</div>
+          
+          </article>
+          <br><hr>
+          
+          <! ----------   Article separator   ---------- >
+          <br>
+          
+          <article class="kb-card">
+          
+          <div class="kb-media">
+          
+          	<a href="AI-Evaluation-Task-Based.html">
+            			<img border="0" 
+            				alt="AI Brand Mythology poster" 
+            				src="assets/images/AI-brand-mythos.jpg" 
+            				width="500">
+            	</a>
+          
+        </div>
+          
+	<div class="kb-card-body">           
+          	<br>
+              	<div class="kb-meta">SEPTEMBER 2015 / AI SYSTEMS</div>
+              		<h3>Task Based Evaluation of GenAI Tools</h3>
+              			<p> A single 1-10 leaderboard feels definitive. <br>
+              				It flattens context, hides tradeoffs, and rewards brand memory over task fit.              
+              			</p>
+              			
+              			<p> A model that scores 9 for coding can score 3 for image gen — same logo, opposite outcome. . 
+              			</p>
+              			
+              			<p>This sheet replaces brand ranking with task evidence.
+              			</p>
+              			
+              			<p> Each cell is scored on observed behavior for that task, not general "intelligence."  
+              			</p>
+              			
+              			<p class="math-note">
+              			No aggregate winner — use the row <strong> relevant</strong> to your work.  
+              			</p><br>          
+              			
+              		 <a href="AI-Evaluation-Task-Based.html" class="card-link">
+              		 <br>Read note <span>↗</span>
+              		 </a><br>
+	</div>
+        </article>
+        <br><hr>
+        
+        <! ----------   Article separator   ---------- >
+        <br>
+        
+        <article class="kb-card">
+        	<div class="kb-media">
+        		<a href="AI-Stratigraphy-of-Intelligence.html">
+            			<img border="0" 
+            				alt="AI Taxonomy Fallacy poster" 
+            				src="assets/images/ai_taxonomy_fallacy_poster.jpg" 
+            				width="500">
+	            	</a>
+               	</div>
+            	
+            	<div class="kb-card-body"><br>
+            	<div class="kb-meta">SEPTEMBER 2015 / AI SYSTEMS</div>
+            		
+            		<h3>The Statigraphy of Intelligence</h3>
+            			<p> The common graphic implies: 
+            			AI ⊃ ML ⊃ DL → GenAI → RAG → Agents, a
+            			s if they were the same type.
+              			</p>
+              			
+              			<p> They are not.
+              			</p>
+              			
+              			<p> AI is the research program (Dartmouth, 1956). 
+              			ML / DL / GenAI are method families within it.
+              			</p>
+              			
+              			<p> RAG and Agents are not types of AI — <strong>they are architectural patterns</strong>: 
+              	    		Retriever (1940s: file cabinets, Hollerith cards) + Generator (2017) + Controller.
+              			</p>
+              			
+              			<p class="math-note">
+              			Informatics vs File Cabinets vs Typewriters vs Email. 
+              			You cannot leave out the file cabinet — the vector DB is the file cabinet.
+              			</p><br>    			         
+              		<a href="AI-Stratigraphy-of-Intelligence.html" class="card-link">
+              			<br>Read note <span>↗</span>
+              		</a><br>
+            	</div>
+	</article>	
+	<br><hr>
+          
+       	<! ----------   Article separator   ----------  >
+        <br>
+          
+	<article class="kb-card">
+        	<div class="kb-media">
+        		<a href="Ai-Taxonomy-Fallacy-No.html">
+        	    		<img border="0" 
+            			alt="AI Taxonomy Fallacy poster" 
+            			src="assets/images/ai_taxonomy_fallacy_poster.webp" 
+            			width="500">
+	            	</a>
+               	</div>
+               	
+               	<div class="kb-card-body">
+		<div class="kb-meta">AUGUST 2015 / AI SYSTEMS</div>
+         		<h3>The AI Taxonomy Fallacy</h3>
+              			<p>
+              			To kill the whole “Types / Evolution / Landscape” bubble.
+              			The familiar ladder — 
+              			Symbolic → ML → Deep Learning → GenAI → Agentic → AGI — confuses substrate, 
+              			capability, and system architecture.
+              			</p>
+              			
+              			<p class="math-note">
+              			A real system is not a step on a ladder. 
+              			It is a coordinate in <strong>S × C × A</strong>.
+              			</p><br>
+              			
+              		<a href="Ai-Taxonomy-Fallacy-No.html" class="card-link">
+              			Read note <span>↗</span>
+              		</a><br>
+		</div>
+          </article>
+          <br><hr>
+               
+          <! ----------   Article separator   ---------- >
+          <br>
+
+          <article class="kb-card">
+          	<div class="kb-media">
+          	
+          		<a href="Ai-Is-Genai.html">
+          			<img border="0" 
+            				alt="Generative AI and Agentic AI diagram" 
+            				src="assets/images/GenAI_is_AI_n.webp" 
+            				width="500">
+	            	</a>
+
+          	</div>
+          	
+          	<div class="kb-card-body"><br>
+              	<div class="kb-meta">AUGUST 2015 / AI SYSTEMS</div>
+              		<h3>The GenAI Evolution Fallacy</h3>
+              			<p>
+              			“Agentic is the new” collapses under engineering inspection.
+              			The agent is a wrapper around the model, not a new foundation-model class.
+              			</p>
+              				<div class="equation">
+              				$$Agent = LLM_\theta + Loop + Tools + Memory + State$$
+              				</div>
+              					<p>
+              					The engineering pattern is still perceive → reason → act inside a control loop.
+              					</p><br>
+              			<a href="Ai-Is-Genai.html" class="card-link">
+              				Read note <span>↗</span>
+              			</a><br>
+              			<br>
+            	</div>
+          </article>
+          <hr>
+          
+          <! ---------- Article separator ---------- >
+          <br>
+
+          <article class="kb-card">
+          	<div class="kb-media">
+          		<a href="Ai-First-Vs-Data.html">
+          			<img border="0" 
+            				alt="AI deployment infographic" 
+            				src="assets/images/ai_deployment_infographic.webp" 
+            				width="500">
+	            	</a>
+            	</div>
+            	
+            	<div class="kb-card-body"><br>
+            	<div class="kb-meta">AUGUST 2015 / AI SYSTEMS</div><br>
+            		<h3>The Data-First Fallacy</h3>
+            			<p>
+                		Data quality cannot be defined independently of the hypothesis,
+                		architecture, and loss function. Data is a derived constraint from
+                		the decision problem, not automatically the starting point.
+              			</p>
+              			
+              	<div class="equation">$$D_{\text{req}} = \{(x,y) \mid I(x;y \mid \theta) > \epsilon\}$$
+              	</div><br>
+              		<a href="Ai-First-Vs-Data.html" class="card-link">Read note <span>↗</span>
+             		</a><br>
+             	</div>
+          </article>
+          <br><hr><br>
+
         </div>
       </section>
+      
+      <! ---------- Article separator ---------- >
 
       <section class="bubble kb-section">
-        <div class="section-heading kb-heading">
-          <div class="section-marker">01 / AI SYSTEMS</div>
-          <h2>Taxonomy, architecture,<br>and deployment fallacies.</h2>
-        </div>
-
-        <div class="kb-grid">
-            
-            
-            <hr>
-
-
-          <article class="kb-card">
-            <div class="kb-media">
-              <img src="assets/images/ai_taxonomy_fallacy_poster.webp" width="1200" alt="AI Taxonomy Fallacy poster">
-            </div>
-            <div class="kb-card-body">
-              <div class="kb-meta">AUGUST 2015 / AI SYSTEMS</div>
-              <h3>The AI Taxonomy Fallacy</h3>
-              <p>
-                To kill the whole “Types / Evolution / Landscape” bubble.
-                The familiar ladder — Symbolic → ML → Deep Learning → GenAI →
-                Agentic → AGI — confuses substrate, capability, and system architecture.
-              </p>
-              <p class="math-note">
-                A real system is not a step on a ladder. It is a coordinate in
-                <strong>S × C × A</strong>.
-              </p>
-              <a href="Ai-Taxonomy-Fallacy-No.html" class="card-link">
-                Read note <span>↗</span>
-              </a>
-            </div>
-          </article>
-          
-          
-          
-          <hr>
-
-              
-
-          <article class="kb-card">
-            <div class="kb-media">
-              <img src="assets/images/GenAI_is_AI_n.webp" width="1200" alt="Generative AI and Agentic AI diagram">
-            </div>
-            <div class="kb-card-body">
-              <div class="kb-meta">AUGUST 2015 / AI SYSTEMS</div>
-              <h3>The GenAI Evolution Fallacy</h3>
-              <p>
-                “Agentic is the new” collapses under engineering inspection.
-                The agent is a wrapper around the model, not a new foundation-model class.
-              </p>
-              <div class="equation">
-                $$Agent = LLM_\theta + Loop + Tools + Memory + State$$
-              </div>
-              <p>
-                The engineering pattern is still perceive → reason → act inside a control loop.
-              </p>
-              <a href="Ai-Is-Genai.html" class="card-link">
-                Read note <span>↗</span>
-              </a>
-            </div>
-          </article>
-          
-          
-          <hr>
-
-
-          <article class="kb-card">
-            <div class="kb-media">
-              <img src="assets/images/ai_deployment_infographic.webp" width="1200" alt="AI deployment infographic">
-            </div>
-            <div class="kb-card-body">
-              <div class="kb-meta">AUGUST 2015 / AI SYSTEMS</div>
-              <h3>The Data-First Fallacy</h3>
-              <p>
-                Data quality cannot be defined independently of the hypothesis,
-                architecture, and loss function. Data is a derived constraint from
-                the decision problem, not automatically the starting point.
-              </p>
-              <div class="equation">
-                $$D_{\text{req}} = \{(x,y) \mid I(x;y \mid \theta) > \epsilon\}$$
-              </div>
-              <a href="Ai-First-Vs-Data.html" class="card-link">
-                Read note <span>↗</span>
-              </a>
-            </div>
-          </article>
-          
-          <hr>
-
-
-        </div>
-      </section>
-
-      <section class="bubble kb-section">
-        <div class="section-heading kb-heading">
-          <div class="section-marker">02 / COGNITION</div>
-          <h2>Concepts that need<br>clean definitions.</h2>
+      	<div class="section-heading kb-heading"><br>
+      	<div class="section-marker">02 / COGNITION</div>
+        	<h2>Concepts that need<br>clean definitions.</h2>
         </div>
 
         <div class="kb-grid compact">
+        
+        	<article class="kb-card text-first">
+            		<div class="kb-card-body">
+            		<div class="kb-meta">REFERENCE / COGNITION</div>
+            			<h3>Conscience</h3>
+            				<p>
+            				An inner cognitive or emotional sense that distinguishes right from wrong,
+            				guiding moral conduct and prompting remorse or satisfaction relative to an
+            				individual value system.
+                			</p>
+                		<a href="manifesto.html" class="card-link">Read more <span>↗</span>
+                		</a><br>
+       			 </div>
+          	</article>
+                <br><hr><br>
 
-          <article class="kb-card text-first">
-            <div class="kb-card-body">
-              <div class="kb-meta">REFERENCE / COGNITION</div>
-              <h3>Conscience</h3>
-              <p>
-                An inner cognitive or emotional sense that distinguishes right from wrong,
-                guiding moral conduct and prompting remorse or satisfaction relative to an
-                individual value system.
-              </p>
-              <a href="manifesto.html" class="card-link">Read more <span>↗</span></a>
-            </div>
-          </article>
-          
+	        <article class="kb-card text-first">
+	        	<div class="kb-card-body">
+	              	<div class="kb-meta">REFERENCE / COGNITION</div>
+	              		<h3>Cognitive</h3>
+	              			<p>
+	              			Mental processes involved in gaining knowledge and comprehension:
+	                		thinking, knowing, remembering, judging, perception, language, and
+	                		problem-solving.
+	              			</p>
+	              			
+	              				<a href="manifesto.html" class="card-link">Read more <span>↗</span>
+	              				</a><br>
+	            	</div>
+	        </article>
+	                  <br>
+	          
           <hr>
-
-          <article class="kb-card text-first">
-            <div class="kb-card-body">
-              <div class="kb-meta">REFERENCE / COGNITION</div>
-              <h3>Cognitive</h3>
-              <p>
-                Mental processes involved in gaining knowledge and comprehension:
-                thinking, knowing, remembering, judging, perception, language, and
-                problem-solving.
-              </p>
-              <a href="manifesto.html" class="card-link">Read more <span>↗</span></a>
-            </div>
-          </article>
-          
-          <hr>
+                  <br>
 
           <article class="kb-card text-first">
             <div class="kb-card-body">
@@ -206,19 +459,20 @@
                 function, with or without subjective awareness.
               </p>
               <a href="manifesto.html" class="card-link">Read more <span>↗</span></a>
+              <br>
             </div>
           </article>
           
-          
+             <br>     
           <hr>
-
+        <br>
           
 
         </div>
       </section>
 
       <section class="bubble network">
-        <div class="section-heading">
+        <div class="section-heading"><br>
           <div class="section-marker">03 / CONTINUE</div>
           <h2>Explore the rest<br>of the lab.</h2>
         </div>
@@ -236,13 +490,13 @@
           <a href="index.html" class="link-bubble">
             <span>Home</span><span class="arrow">↗</span>
           </a>
-        </div>
+        </div><br>
       </section>
 
     </main>
 
     <footer class="site-footer">
-      <div class="footer-left">
+      <div class="footer-left"><br>      
         <span>ZINNIA LABS</span>
         <span class="muted">Knowledge / Research / Applied Systems</span>
       </div>
