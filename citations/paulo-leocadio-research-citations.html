@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090b0a">
+<title>Citation Index · Paulo H. Leocadio | Zinnia Labs</title>
+<meta name="description" content="Citations to Paulo H. Leocadio’s articles and book chapters, and to Microsoft white papers in which he is credited. Explore citing publications, DOIs and reference locations.">
+<style>
+:root {
+  --bg:#090b0a; --panel:#111412; --surface:#181c19; --rule:#2a302c;
+  --ink:#f3f6f3; --soft:#bdc6bf; --muted:#99a59c; --green:#a3fb76; --mint:#ceffb7;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --pad:clamp(20px,2.45vw,33px);
+  --columns: 65px minmax(0,2.48fr) minmax(0,1fr) minmax(106px,.54fr);
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+html { background:var(--bg); color:var(--ink); -webkit-text-size-adjust:100%; scroll-padding-top:20px }
+body { margin:0; font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:radial-gradient(ellipse 850px 375px at 74% 150px,#11201369,transparent) }
+h1,h2,h3,p { margin:0 }
+a { color:inherit; text-decoration:none }
+button,input { color:inherit; font:inherit; background:none; border:none; padding:0; min-width:0 }
+button { cursor:pointer }
+button:disabled { cursor:default; opacity:.45 }
+a:hover,button:not(:disabled):hover { color:var(--green) }
+:focus-visible { outline:2px solid var(--green); outline-offset:4px; border-radius:3px }
+::selection { color:#061104; background:#b7ff8c }
+.icon { width:1em; height:1em; flex-shrink:0; stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; vertical-align:-.16em }
+.symbols { position:absolute; width:0; height:0 }
+.sr,.skip:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.skip:focus { display:inline-block; padding:10px 20px }
+.container { max-width:1190px; width:89%; margin-inline:auto }
+.mast { border-bottom:1px solid #222823; background:#090b0a }
+.mast-inner,.brand,nav,nav a,.stats,.stats span,.kicker,.tools,.toolbar,.filters,.filters button,.fold,.search,.books,.feedback,.eyeline,.kind,.actions,.toggle,.source,.line,.identifier,.inline-links,.foot,.foot a,.icon-button { display:flex; align-items:center }
+.mast-inner,.toolbar,.eyeline,.foot,.feedback { justify-content:space-between }
+.mast-inner { min-height:76px; gap:22px }
+.brand { font-size:18px; font-weight:600; letter-spacing:-.58px; gap:12px; white-space:nowrap }
+.brand svg { color:var(--green); filter:drop-shadow(0 0 9px #93ff6f2e) }
+nav { gap:clamp(21px,2.6vw,39px); align-self:stretch }
+nav a { align-self:stretch; position:relative; font-weight:500; font-size:14px; color:var(--soft); gap:5px; white-space:nowrap }
+nav a[aria-current] { color:var(--green) }
+nav a[aria-current]::after { content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px; background:var(--green); box-shadow:0 -3px 16px #93ff6345 }
+nav a .icon { color:var(--muted) }
+nav a:hover .icon { color:inherit; transform:translate(1px,-1px) }
+.hero { position:relative; isolation:isolate; display:flex; align-items:center; min-height:clamp(243px,21.2vw,308px); padding:34px 0 31px }
+.hero-copy { position:relative; z-index:1 }
+.kicker,.kind,.colheads { font:600 11px/1.45 var(--mono); text-transform:uppercase; letter-spacing:.13em }
+.kicker { color:var(--green); gap:12px; width:fit-content; letter-spacing:.15em }
+.kicker:before { content:""; width:27px; height:2px; background:var(--green); box-shadow:0 0 11px #87ff6366 }
+.kicker span { color:#60755d }
+.kicker:hover { color:white }
+h1 { font-size:clamp(66px,6.6vw,98px); line-height:1.09; font-weight:550; letter-spacing:-.068em; margin:14px 0 19px }
+h1 em { font:italic 1.045em/.94 Georgia,"Times New Roman",serif; color:var(--green); letter-spacing:-.067em; text-shadow:0 0 32px #92ff6033 }
+.stats { flex-wrap:wrap; gap:0; color:var(--soft); font-size:15px }
+.stats span { gap:6px; line-height:1.25 }
+.stats span + span:before { content:""; width:1px; height:15px; background:#384139; margin:0 13px 0 19px }
+.stats strong { font-weight:600; font-variant-numeric:tabular-nums; color:var(--ink) }
+.stats .range { font-family:var(--mono); font-size:13px }
+.art { position:absolute; right:0; top:0; width:48%; height:100%; pointer-events:none; z-index:0 }
+.art:before,.art:after { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 52% 56%,#68fb4314,transparent) }
+.art:after { inset:0; background-image:radial-gradient(#a7ff862f .8px,transparent .9px); background-size:17px 17px; mask-image:radial-gradient(ellipse 56% 64%,#000 24%,transparent 98%); z-index:-1 }
+.art svg { position:absolute; width:100%; height:100%; overflow:visible }
+#index:focus { outline:none }
+.toolbar { gap:24px; border-bottom:1px solid var(--rule); margin-bottom:25px }
+.filters { gap:clamp(18px,2vw,30px); align-self:stretch }
+.filters button { gap:8px; color:var(--soft); font-weight:500; font-size:14px; white-space:nowrap; position:relative; min-height:60px; align-self:stretch; padding-bottom:9px }
+.filters span { font:12px var(--mono); color:var(--muted) }
+.filters [aria-pressed=true],.filters [aria-pressed=true] span { color:var(--green) }
+.filters [aria-pressed=true]:after { content:""; position:absolute; height:2px; background:var(--green); bottom:-1px; left:0; right:0; box-shadow:0 0 10px #a3fb763b }
+.tools { gap:18px; margin-bottom:15px }
+.search { background:#101311; border:1px solid #303732; border-radius:8px; color:var(--muted); height:41px; padding-inline:13px; gap:10px }
+.search:focus-within { border-color:var(--green); box-shadow:0 0 0 3px #9efc7412 }
+.search .icon { width:18px; height:18px }
+.search input { width:clamp(184px,17vw,240px); font-size:14px; outline:0; color:var(--ink) }
+.search input::placeholder { opacity:1; color:var(--muted) }
+input[type=search]::-webkit-search-cancel-button { cursor:pointer }
+.fold { min-width:106px; min-height:40px; justify-content:center; gap:8px; font-size:14px; color:var(--soft); white-space:nowrap }
+.fold .icon { font-size:17px }
+.books { gap:8px; flex-wrap:wrap; margin:-4px 0 21px }
+.books button { font-size:14px; color:var(--soft); border:1px solid var(--rule); padding:7px 12px; border-radius:7px }
+.books button[aria-pressed=true] { color:var(--green); background:#182712; border-color:#395431 }
+.feedback { flex-wrap:wrap; gap:8px; font-size:14px; color:var(--soft); margin:-5px 0 20px }
+.reset { color:var(--green); text-decoration:underline; text-underline-offset:4px }
+#cards { display:grid; gap:27px }
+.record { border-radius:16px; overflow:clip; border:1px solid #333c35; background:var(--panel); box-shadow:0 8px 25px #0003; min-width:0; overflow-wrap:anywhere; transition:border-color .2s }
+.record:target,.record:focus-within { border-color:#65865d }
+.record-head { padding:22px var(--pad) 24px; position:relative; background:linear-gradient(110deg,#1b201d,#151816 72%); box-shadow:inset 0 1px #ffffff05 }
+.record-head:before { content:""; width:3px; height:32px; position:absolute; top:24px; left:0; background:var(--green); box-shadow:0 0 16px #8cff6a65; border-radius:0 2px 2px 0 }
+.kind { color:var(--green); gap:9px; letter-spacing:.115em; font-size:12px }
+.kind .icon { width:17px; height:17px }
+.kind time { color:var(--soft); font-weight:400; letter-spacing:.06em }
+.kind time:before { content:"/"; color:#6b766d; margin:0 11px 0 1px }
+.actions { gap:13px; flex-shrink:0 }
+.icon-button { justify-content:center; height:32px; width:32px; font-size:18px; color:var(--muted); border-radius:6px }
+.icon-button:hover { background:#c7ffb70b }
+.toggle { gap:11px; font-size:13px; font-weight:500; color:var(--green); min-height:34px }
+.toggle span { padding:4px 12px; background:#a7ff740b; border:1px solid #a7ff7436; border-radius:100px; line-height:1.4 }
+.toggle .icon { width:19px; height:19px; color:var(--soft); transition:transform .18s }
+.toggle:hover span { background:#a7ff7412; border-color:#a7ff7468 }
+.toggle[aria-expanded=true] .icon { transform:rotate(180deg) }
+.record h2 { font-size:clamp(23px,2vw,29px); line-height:1.28; max-width:1020px; letter-spacing:-.029em; margin:9px 0 9px; font-weight:600; text-wrap:pretty }
+.byline,.role { line-height:1.55; font-size:15px; color:var(--soft) }
+.byline span { color:#737d75; margin:0 9px }
+.role { margin-top:5px; font-size:14px }
+.line,.inline-links { gap:8px 19px; flex-wrap:wrap }
+.line { margin-top:12px; min-height:26px; font-size:13px }
+.identifier { flex-wrap:wrap; gap:2px 9px; min-width:0; color:var(--soft) }
+.identifier>span { color:var(--muted); font:11px/1.6 var(--mono); text-transform:uppercase; letter-spacing:.065em }
+code,.doi { font:13px/1.55 var(--mono); letter-spacing:-.012em }
+.identifier .doi-link .icon { margin-left:3px }
+.identifier .icon-button { height:26px; width:26px; font-size:15px; margin-left:-6px }
+.identifier>a:hover,.source:hover,.doi:hover,.foot a:hover { color:var(--mint); text-decoration:underline; text-underline-offset:3px }
+.inline-links { gap:7px 17px }
+.source { color:var(--green); width:fit-content; max-width:100%; font-weight:500; font-size:14px; gap:4px; min-height:26px }
+.source .icon { width:14px; height:14px; stroke-width:2 }
+.line .inline-links { border-left:1px solid #3b483d; padding-left:18px }
+.version { margin-top:4px; column-gap:10px }
+.book-line { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; margin-bottom:6px; color:var(--muted); font-size:13px }
+.colheads,.entry { display:grid; grid-template-columns:var(--columns); padding-inline:var(--pad); gap:clamp(16px,2vw,31px); border-top:1px solid var(--rule) }
+.colheads { color:var(--muted); padding-block:12px; background:#0e110f; letter-spacing:.105em; font-size:11px }
+.entry { align-items:start; padding-block:24px; background:#111412 }
+.entry:nth-child(odd) { background:#131714 }
+.entry:hover { background:#161c17 }
+.entry > * { min-width:0 }
+.year { font:15px/1.55 var(--mono); color:var(--mint) }
+h3 { letter-spacing:-.014em; font-size:17px; font-weight:600; line-height:1.38; text-wrap:pretty }
+.authors,.venue,.note { font-size:14px; line-height:1.54; color:var(--soft) }
+.authors { margin-top:7px }
+.authors button { margin-left:7px; font-size:13px; font-weight:500; color:var(--green); min-height:24px }
+.authors button:hover { text-decoration:underline }
+.venue { color:var(--muted); margin:1px 0 }
+.doi { display:inline-block; max-width:100%; margin-top:5px; font-size:12.5px; color:var(--green) }
+.doi .icon { margin-left:3px }
+.outlinks { display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-top:-2px }
+
+.method { margin:45px 0 40px; max-width:830px; color:var(--muted); font-size:15px; line-height:1.65 }
+.method h2 { font-size:18px; color:var(--soft); margin-bottom:9px }
+.method p + p { margin-top:7px }
+.foot { border-top:1px solid var(--rule); padding-block:25px 40px; font-size:14px; color:var(--soft) }
+.foot a { gap:6px }
+#toast,dialog { background:#1a211c; padding:14px 20px; color:var(--mint); font-size:15px; border-radius:10px; border:1px solid #55734c; box-shadow:0 2px 30px #0007 }
+#toast { position:fixed; z-index:10; bottom:20px; left:50%; transform:translateX(-50%); white-space:nowrap }
+dialog { width:min(500px,90%); padding:24px }
+dialog h2 { font-size:19px }
+dialog input { margin:20px 0; width:100%; border:1px solid var(--rule); padding:12px; color:white; background:#101310 }
+dialog::backdrop { background:#0009 }
+@media (max-width:1120px) {
+  .container { width:92% }
+  .filters { gap:18px }
+  .tools { gap:12px }
+  :root { --columns:54px minmax(0,2.2fr) minmax(0,1.05fr) minmax(103px,.55fr) }
+}
+@media (max-width:965px) {
+  .toolbar { flex-direction:column-reverse; gap:6px; align-items:stretch; margin-bottom:20px }
+  .tools { margin-bottom:0; gap:18px }
+  .filters { gap:27px }
+  .filters button { min-height:52px; padding-bottom:0 }
+  .search { flex:1 }
+  .search input { flex:1; width:100% }
+  .hero { min-height:224px }
+  .art { width:43%; right:0 }
+  .stats { font-size:14px }
+  .stats span + span:before { margin:0 6px 0 12px }
+  .entry,.colheads { grid-template-columns:48px minmax(0,1fr) minmax(112px,.31fr); gap:12px 21px }
+  .colheads span:nth-child(3) { display:none }
+  .note { grid-column:2; grid-row:2; border-left:2px solid #455542; padding-left:10px; font-size:13px }
+  .outlinks { grid-column:3; grid-row:1 / span 2 }
+  .line .inline-links { border:0; padding:0 }
+}
+@media (max-width:795px) {
+  .container { width:93% }
+  nav { gap:18px }
+  nav a { font-size:13px }
+  .brand { gap:8px; font-size:17px }
+  .brand svg { width:32px }
+  h1 { font-size:clamp(52px,8.1vw,66px) }
+  .stats { font-size:13px }
+  .stats .range { font-size:12px }
+  .stats span + span:before { margin:0 3px 0 9px }
+  .mast-inner { min-height:65px }
+  .art { width:44% }
+}
+@media (max-width:680px) {
+  .mast-inner { flex-direction:column; gap:1px; padding-top:10px; align-items:flex-start }
+  nav { justify-content:space-between; gap:6px; min-height:45px }
+  .brand svg { width:30px; height:30px }
+  .container { width:calc(100% - 36px) }
+  .art { top:4px; height:74%; width:37% }
+  .hero { min-height:0; padding:31px 0 26px }
+  h1 { font-size:8.9vw; margin:12px 0 22px }
+  .kicker { font-size:10px; gap:8px; letter-spacing:.11em }
+  .kicker:before { width:16px }
+  .filters { gap:6px; justify-content:space-between }
+  .filters button { font-size:13px; gap:5px }
+  .filters span { display:none }
+  .tools { gap:12px }
+  .search { gap:7px; padding-inline:10px; min-height:43px }
+  .search input { font-size:16px }
+  .search input::placeholder { font-size:13px }
+  .fold { font-size:13px; min-width:92px; gap:5px }
+  :root { --pad:18px }
+  .record { border-radius:13px }
+  .record-head { padding-block:15px 19px }
+  .record-head:before { height:25px; top:20px }
+  .record h2 { font-size:22px; line-height:1.31; margin:10px 0 9px }
+  .kind { letter-spacing:.075em; font-size:11px; gap:6px }
+  .kind time:before { margin:0 6px 0 0 }
+  .actions,.toggle { gap:5px }
+  .toggle span { padding:4px 8px; font-size:12px }
+  .byline { font-size:14px }
+  .byline span { margin:0 6px }
+  .identifier { gap:3px 7px }
+  .identifier>span { flex-basis:100% }
+  .line { gap:6px 13px }
+  .line .inline-links { flex-basis:100% }
+  .inline-links { gap:6px 18px }
+  .colheads { display:none }
+  .entry { display:block; padding-block:18px 19px }
+  .year { display:block; font-size:14px; font-weight:600; margin-bottom:6px; color:var(--green) }
+  .year:before { content:'Citing publication  /  '; font:11px var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); white-space:pre }
+  .note { margin-top:12px; padding-left:12px }
+  .note.empty { display:none }
+  .outlinks { flex-direction:row; align-items:center; flex-wrap:wrap; gap:5px 20px; margin-top:10px }
+  .source,.doi { min-height:30px; align-content:center }
+  .authors button { min-height:28px }
+  #cards { gap:19px }
+  .method { margin-block:30px }
+  .books { gap:5px }
+  .books button { text-align:left; font-size:13px }
+  .doi,code { font-size:12px }
+  .feedback { font-size:13px }
+}
+@media (max-width:480px) {
+  .stats { font-size:12px; gap:0; justify-content:flex-start }
+  .stats span { gap:4px }
+  .stats span + span:before { margin:0 4px 0 8px; height:12px }
+  .stats .range { font-size:11px }
+  .filters button { font-size:12.5px }
+  .tools { gap:10px }
+  .search { min-width:0 }
+  .search input::placeholder { font-size:12px }
+  .books { display:grid; grid-template-columns:1fr }
+  .art { width:36%; top:7px }
+  .kind { flex-wrap:wrap; gap:4px; font-size:10.5px }
+  .kind time:before { margin-right:4px }
+  .record h2 { font-size:21px }
+  .identifier>span { font-size:10px }
+  .inline-links .source,.outlinks .source { font-size:13.5px }
+}
+@media (max-width:380px) {
+  .container { width:calc(100% - 24px) }
+  :root { --pad:14px }
+  .stats { font-size:11.5px }
+  .stats span + span:before { margin:0 1px 0 5px }
+  .stats .range { font-size:10.5px }
+  nav a { font-size:12px; gap:2px }
+  .filters button { font-size:11.7px }
+  .actions { gap:0 }
+  .kind .icon { display:none }
+  .search input::placeholder { font-size:11px }
+  .record h2 { font-size:20px }
+  .toggle { gap:4px }
+  .toggle span { font-size:11px }
+}
+@media (prefers-reduced-motion:reduce) {
+  * { transition:none!important }
+}
+@media print {
+  :root { --ink:black; --soft:#222; --muted:#333; --green:#13411a; --mint:#111; --rule:#bbb; --columns:43px 2fr 1fr 78px; --pad:8px }
+  body,.record,.entry,.record-head,.entry:nth-child(odd),.colheads { background:white; box-shadow:none; color:black }
+  header.mast,.art,.toolbar,.books,.actions,.icon-button,.reset,.foot,.authors button,.kicker:before,.record-head:before,#toast { display:none!important }
+  .container { width:100% }
+  .hero { min-height:auto; padding:0 0 18px }
+  h1 { font-size:38px; margin:6px 0 }
+  .record { overflow:visible; border-color:#aaa; border-radius:0 }
+  #cards { display:block }
+  .record { margin-bottom:16px }
+  .record-head,.entry { break-inside:avoid; padding-block:10px }
+  .record-head,.colheads { break-after:avoid }
+  .record h2 { font-size:18px }
+  .entry { display:block }
+  .colheads { display:none }
+  h3,.source { font-size:14px }
+  .year,.authors,.venue,.note,.doi,.byline,.role,.identifier code { font-size:12px }
+  .note { border:0; padding:0; margin:4px 0 }
+  .outlinks,.inline-links { display:flex; flex-direction:row; flex-wrap:wrap; gap:10px }
+  .source { min-height:0; font-size:12px }
+}
+</style>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M6.5 17.5l11-11m-10 0h10v10"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="i-lens" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="6.8"/><path d="m15.4 15.4 5 5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-fold" viewBox="0 0 24 24"><path d="m6 3 6 6 6-6M6 21l6-6 6 6"/></symbol>
+  <symbol id="i-unfold" viewBox="0 0 24 24"><path d="m6 9 6-6 6 6M6 15l6 6 6-6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m5.5 9 6.5 6.5L18.5 9"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M4 15V5q0-2 2-2h9"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-6.5 1L5 12.5a4.6 4.6 0 0 0 6.5 6.5l2.5-2.5m2.5-3 2.5-2.5a4.6 4.6 0 0 0-6.5-6.5L10 7"/></symbol>
+  <symbol id="i-article" viewBox="0 0 24 24"><path d="M5 2.5h9l5 5v14H5zM14 3v5h5M9 12h6m-6 4h5"/></symbol>
+  <symbol id="i-chapter" viewBox="0 0 24 24"><path d="M2 4c5-1 8 0 10 2 2-2 5-3 10-2v15c-4-1-7-1-10 1-3-2-6-2-10-1zM12 6v14"/></symbol>
+  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M8 3h13v14H8zM16 21H3V8m9 0h5m-5 4h3"/></symbol>
+</svg>
+<a class="skip" href="#index">Skip to citations</a>
+<header class="mast">
+  <div class="container mast-inner">
+    <a class="brand" href="https://zinnia.holdings/phml/" title="Paulo H. Leocadio’s profile">
+      <svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m3 12 17-8 17 8-17 8z"/><path d="m3 20 17 8 17-8" opacity=".8"/><path d="m3 28 17 8 17-8" opacity=".54"/>
+      </svg>Paulo H. Leocadio
+    </a>
+    <nav aria-label="Research and books">
+      <a href="#top" aria-current="page">Citations</a>
+      <a href="https://zinnia.holdings/paulo-leocadio/paulo-leocadio-research-impact.html">Impact</a>
+      <a class="outside" href="https://orcid.org/0000-0002-4992-4541" target="_blank" rel="noopener noreferrer">ORCID <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="outside" href="https://www.amazon.com/author/pauloleocadio" target="_blank" rel="noopener noreferrer">Amazon Author <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <header class="hero">
+    <div class="hero-copy">
+      <a class="kicker" href="https://zinnia.holdings/paulo-leocadio/paulo-leocadio-research-hub.html">Zinnia Labs <span>/</span> Research</a>
+      <h1>Citation <em>Index</em></h1>
+      <div class="stats" id="stats" aria-label="Index totals"></div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 540 255" fill="none" role="presentation" id="volume">
+        <defs>
+          <linearGradient id="leaves" x1="0" y1="0" x2="1" y2="0">
+            <stop stop-color="#58ae57"/><stop offset=".28" stop-color="#b5ff86"/>
+            <stop offset=".50" stop-color="#a0f779"/><stop offset=".7" stop-color="#d7ff9f"/><stop offset="1" stop-color="#6eec6d"/>
+          </linearGradient>
+          <radialGradient id="spark">
+            <stop stop-color="#e6ffba"/><stop offset=".18" stop-color="#afff71" stop-opacity=".7"/><stop offset="1" stop-color="#8dff54" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+      </svg>
+    </div>
+  </header>
+
+  <section id="index" aria-label="Citation records" tabindex="-1">
+    <div class="toolbar" hidden>
+      <div id="filters" class="filters" role="group" aria-label="Type of cited work"></div>
+      <div class="tools">
+        <label class="search">
+          <svg class="icon" aria-hidden="true"><use href="#i-lens"/></svg>
+          <input type="search" aria-label="Search citations by title, author, year, journal or DOI" placeholder="Search title, author, DOI…" id="query" autocomplete="off" spellcheck="false">
+        </label>
+        <button id="fold" class="fold" type="button"></button>
+      </div>
+    </div>
+    <div id="book-filter" class="books" role="group" aria-label="Filter by book" hidden></div>
+    <div class="feedback" id="feedback" hidden>
+      <span id="found"></span><button class="reset" type="button">Clear filters</button>
+    </div>
+    <div id="cards"></div>
+    <p id="startup">Loading the citation index…</p>
+    <noscript><p>Enable JavaScript to browse the interactive records. You can also visit <a href="https://orcid.org/0000-0002-4992-4541">ORCID</a> and the <a href="https://zinnia.holdings/paulo-leocadio/paulo-leocadio-research-impact.html">research impact page</a>.</p>
+    <style>#startup{display:none}</style></noscript>
+  </section>
+
+  <aside class="method">
+    <h2>About this index</h2>
+    <p>Each card groups the publications that cite one work. A publication that cites two works appears under both and counts once in the total. The date range follows the citing publications.</p>
+    <p>Chapter DOIs identify the preprints. The book links lead to the published editions. The Microsoft papers list my role in their credits. Archive and printed DOIs are shown as identifiers when the original link is unavailable.</p>
+  </aside>
+</main>
+<footer class="container foot">
+  <a href="https://zinnia.holdings/paulo-leocadio/paulo-leocadio-research-hub.html">Research hub <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+</footer>
+<p class="sr" role="status" id="live"></p>
+<div id="toast" role="status" hidden></div>
+<dialog aria-labelledby="copy-label" id="manual">
+  <form method="dialog"><h2 id="copy-label">Copy the selected text</h2>
+  <input readonly aria-label="Text to copy"><button>Done</button></form>
+</dialog>
+<script>
+'use strict';
+/* ========== CITATION DATA · EDIT HERE ==========
+   Each entry in works represents one cited work. Add references to its
+   citations array. A DOI on a citing record creates a DOI link automatically.
+   Add any number of { title: '...', url: 'https://...' } objects to sources.
+   Omit note or doi when unavailable. Keep each work id unique and permanent.
+   The order of works below is the default reading order.
+*/
+const paulo = 'Paulo H. Leocadio';
+const papers = 'https://zinnia.holdings/paulo-leocadio/papers/';
+const books = {
+  aws: { title: 'Mastering AWS Cloud', edition: 'BPB Publications, 2025',
+         url: 'https://zinnia.holdings/paulo-leocadio/2393-1/' },
+  nlp: { title: 'Mastering NLP with Hugging Face', edition: 'BPB Publications, 2026',
+         url: 'https://zinnia.holdings/2393-2/' }
+};
+
+// These publications each cite two different works. Only the note changes.
+const control = {
+  year: 2025,
+  title: 'Artificial Intelligence and Control in the Cardiac Pacemakers',
+  authors: 'Ana María Castillo-Rivera, Salvador Castillo-Rivera',
+  venue: 'Harnessing AI for Control Engineering · Ch. 6 · IGI Global · pp. 113–136',
+  doi: '10.4018/979-8-3693-7812-0.ch006',
+  sources: [{ title: 'IGI Global', url: 'https://www.igi-global.com/gateway/chapter/377538' }]
+};
+const thesis = {
+  year: 2025, lang: 'uk',
+  title: 'Метод забезпечення відмовостійкості мікросервісів у AWS',
+  authors: 'О. В. Ткаченко',
+  venue: 'Bachelor’s thesis · Kharkiv National University of Radio Electronics',
+  sources: [
+    { title: 'NURE', url: 'https://openarchive.nure.ua/handle/document/32738' },
+    { title: 'PDF', url: 'https://openarchive.nure.ua/bitstreams/7f9c6d78-6846-4310-8685-8cb4e37bb83f/download' }
+  ]
+};
+const agile = {
+  year: 2003,
+  title: 'Agile Web Engineering (AWE) Process: Multidisciplinary Stakeholders and Team Communication',
+  authors: 'Andrew McDonald, Ray Welland',
+  venue: 'Web Engineering · ICWE 2003 · Springer · pp. 515–518',
+  doi: '10.1007/3-540-45068-8_95',
+  sources: [{ title: 'Springer', url: 'https://link.springer.com/chapter/10.1007/3-540-45068-8_95' }]
+};
+
+const works = [
+  // ARTICLES
+  {
+    id: 'cardiac-pacemakers', type: 'article', year: 2023,
+    title: 'Cardiac Pacemakers – The Route to Implantable Artificial Intelligence',
+    authors: paulo, venue: 'Brainz Magazine',
+    doi: '10.6084/m9.figshare.24520621', doiLabel: 'Archive DOI',
+    sources: [
+      { title: 'Magazine', url: 'https://www.brainzmagazine.com/post/cardiac-pacemakers-the-route-to-implantable-artificial-intelligence' },
+      { title: 'PDF', url: papers + 'cardiac-pacemakers-the-route-to-implantable-artificial-intelligence.pdf' }
+    ],
+    citations: [
+      {
+        year: 2026,
+        title: 'Causal AI in Cardiac Arrhythmia: From Pattern Recognition to Mechanistic Insight',
+        authors: 'Bara AbuBaha, Samia Aldwaik, Sarah Saife, Yousef Mahmoud-Barqawi, Layan Omar, Omar Sawafta, Mohannad Sawalha, Hafez Nassar, Zeyad Alqasem, Karmel Khuffash, Hossam Salameh, Mohammed AbuBaha',
+        venue: 'Clinical Cardiology · 49(4) · e70293',
+        doi: '10.1002/clc.70293',
+        sources: [
+          { title: 'Wiley', url: 'https://onlinelibrary.wiley.com/doi/10.1002/clc.70293' },
+          { title: 'Full text', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13054832/' }
+        ],
+        note: 'Reference 67 links to the copy on ResearchGate.'
+      },
+      { ...control, note: 'Reference 38 cites version 1 of the archived article.' },
+      {
+        year: 2024, lang: 'nl',
+        title: 'Een behandelplan voor medische innovatie: Gevolgen AI Act voor AI-systemen die ook onder MDR/IVDR vallen',
+        authors: 'Erik Vollebregt, Cécile van der Heijden, Theo Hooghiemstra, Marlies van Eck, Robin Verhoef, Wimmy Choi',
+        venue: 'Dutch Ministry of Health, Welfare and Sport (VWS) · Report · 19 December 2024',
+        sources: [
+          { title: 'Ministry', url: 'https://www.datavoorgezondheid.nl/documenten/2025/01/06/de-impact-van-de-ai-verordening-op-medische-technologie-onder-de-mdr-en-ivdr' },
+          { title: 'PDF · p. 21', url: 'https://www.datavoorgezondheid.nl/site/binaries/site-content/collections/documents/2025/01/06/de-impact-van-de-ai-verordening-op-medische-technologie-onder-de-mdr-en-ivdr/rapport-vergelijkende-analyse-ai-act-en-mdr-ivdr.pdf#page=22' }
+        ],
+        note: 'Page 21 distinguishes conventional pacemakers from those that use AI. The ministry posted the report in January 2025.'
+      }
+    ]
+  },
+  {
+    id: 'implantable-devices', type: 'article', year: 2024,
+    title: 'Advancements in Implantable Medical Devices: A Comprehensive Analysis of Artificial Intelligence Integration, Adoption, and Applicability in Bio-Tech Innovations',
+    authors: paulo, venue: 'International Journal of Computer Science and Information Technology · 1(1)',
+    doi: '10.5121/ijcsit.2024.02101', doiLabel: 'Printed DOI',
+    sources: [{ title: 'Journal PDF', url: 'https://flyccs.com/jounals/IJCST/paper/Vol00125.pdf' }],
+    versions: [
+      { title: 'Revised manuscript', doi: '10.6084/m9.figshare.26279518', url: papers + 'advancements-in-implantable-medical-devices-a-comprehensive-analysis-of-artifici.pdf' },
+      { title: 'Original manuscript', doi: '10.6084/m9.figshare.26277886', url: papers + 'advancements-in-implantable-medical-devices-a-comprehensive-analysis.pdf' }
+    ],
+    citations: [
+      {
+        year: 2026,
+        title: 'Research Progress and Critical Challenges of Bioartificial Kidneys in Renal Replacement Therapy for End-Stage Renal Disease',
+        authors: 'Luoyi Chen, Qiang Zhang, Yizhong Tu, Tong Chen, Yunliang Xie, Kaixin Lan, Wei Yan, Chunyuan Xue, Shuangjin Yu, Jiang Qiu',
+        venue: 'Biomolecules · 16(8) · 1161',
+        doi: '10.3390/biom16081161',
+        sources: [
+          { title: 'MDPI', url: 'https://www.mdpi.com/2218-273X/16/8/1161' },
+          { title: 'Full text', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13511513/' }
+        ],
+        note: 'Reference 112 identifies the revised manuscript by its archive DOI.'
+      },
+      {
+        year: 2026,
+        title: 'Big Data and Machine Learning in Industry 6.0',
+        authors: 'Hammad Majeed, Tehreema Iftikhar',
+        venue: 'Intelligent Manufacturing in Industry 6.0: A Climate Resilience Approach · Springer · pp. 209–235',
+        doi: '10.1007/978-3-032-07278-8_7',
+        sources: [{ title: 'Springer', url: 'https://link.springer.com/chapter/10.1007/978-3-032-07278-8_7' }],
+        note: 'Reference 96 lists the OAJ Applied Science and Technology edition, 2(1).'
+      },
+      {
+        year: 2025,
+        title: 'Innovations and Challenges in RF Antenna Technologies for Implantable Medical Devices Communication',
+        authors: 'Mohamed Benaissa, Abdelhalim Chaabane, Hussein Attia, Ibraheem Al-Naib',
+        venue: 'IEEE Journal of Microwaves · 5(3) · pp. 526–542',
+        doi: '10.1109/JMW.2025.3555480',
+        sources: [{ title: 'IEEE', url: 'https://ieeexplore.ieee.org/document/10978852' }],
+        note: 'Reference 113 lists the OAJ Applied Science and Technology edition, 2(1).'
+      },
+      { ...control, note: 'Reference 39 gives the DOI printed in the journal.' }
+    ]
+  },
+  {
+    id: 'prototyping', type: 'article', year: 2024,
+    title: 'Navigating Prototyping Excellence: A Comprehensive Framework Integrating Technological Feasibility, Market Research, Resource Allocation, and Iterative Design Processes',
+    authors: paulo, venue: 'International Journal of Education · 1(1)',
+    doi: '10.6084/m9.figshare.24938814', doiLabel: 'Archive DOI',
+    sources: [
+      { title: 'Journal PDF', url: 'https://flyccs.com/jounals/IJEMS/paper/Vol024.pdf' },
+      { title: 'ResearchGate', url: 'https://www.researchgate.net/publication/378479800' }
+    ],
+    citations: [
+      {
+        year: 2025,
+        title: 'Structure, principle, technical bottlenecks, and application potential of electrochemical flow capacitors',
+        authors: 'Xuexue Pan, Houhua Zhou, Jun Wang',
+        venue: 'Ionics · 32(2) · pp. 1355–1402',
+        doi: '10.1007/s11581-025-06818-9',
+        sources: [{ title: 'Springer', url: 'https://link.springer.com/article/10.1007/s11581-025-06818-9' }],
+        note: 'Reference 265. First published online in 2025, in print in February 2026.'
+      },
+      {
+        year: 2025,
+        title: 'A Framework for Embedding Design Thinking in Engineering Education and Practice',
+        authors: 'Kazeem Aderemi Bello, Rendani Wilson Maladzhi, Mbuyu Germain Ntunka, Lucy Khumalo, Jacob Adedayo Adedeji',
+        venue: 'Conference on Information Communications Technology and Society (ICTAS) · Durban · pp. 1–6',
+        doi: '10.1109/ICTAS64866.2025.11155662',
+        sources: [{ title: 'IEEE', url: 'https://ieeexplore.ieee.org/document/11155662' }],
+        note: 'Reference 19 identifies the article in the first issue of the journal.'
+      },
+      {
+        year: 2025,
+        title: 'The nexus between the design thinking, strategy formulation and innovation in SMEs: an integrative review',
+        authors: 'Anos Chitamba',
+        venue: 'International Journal of Business Ecosystem & Strategy · 7(3) · pp. 204–211',
+        doi: '10.36096/ijbes.v7i3.884',
+        sources: [{ title: 'Journal', url: 'https://www.bussecon.com/ojs/index.php/ijbes/article/view/884' }],
+        note: 'The bibliography lists the article under Leocadio, P. H. (2024).'
+      },
+      {
+        year: 2024,
+        title: 'Advancements in Marketing Education: The Evolution of the API Model through Iterative Feedback',
+        authors: 'Maja Martinović',
+        venue: 'International Journal of Innovative Science and Research Technology · 9(8) · pp. 1887–1898',
+        doi: '10.38124/ijisrt/IJISRT24AUG1219',
+        sources: [{ title: 'Journal', url: 'https://www.ijisrt.com/advancements-in-marketing-education-the-evolution-of-the-api-model-through-iterative-feedback' }],
+        note: 'Reference 14 links directly to the journal PDF.'
+      }
+    ]
+  },
+  {
+    id: 'ai-marketing', type: 'article', year: 2022,
+    title: 'Artificial Intelligence Data Drive Marketing',
+    authors: paulo, venue: 'Brainz Magazine',
+    doi: '10.6084/m9.figshare.21217871', doiLabel: 'Archive DOI',
+    sources: [
+      { title: 'Magazine', url: 'https://www.brainzmagazine.com/post/artificial-intelligence-data-drive-marketing' },
+      { title: 'PDF', url: papers + 'artificial-intelligence-data-drive-marketing.pdf' }
+    ],
+    citations: [
+      {
+        year: 2024,
+        title: 'Leveraging AI to Enhance Marketing and Customer Engagement Strategies in the French Market',
+        authors: 'Rachid Ejjami',
+        venue: 'International Journal for Multidisciplinary Research · 6(3) · 23147',
+        doi: '10.36948/ijfmr.2024.v06i03.23147',
+        sources: [
+          { title: 'PDF', url: 'https://www.ijfmr.com/papers/2024/3/23147.pdf' },
+          { title: 'ResearchGate', url: 'https://www.researchgate.net/publication/381614030_Leveraging_AI_to_Enhance_Marketing_and_Customer_Engagement_Strategies_in_the_French_Market' }
+        ],
+        note: 'Reference 47 cites the Brainz Magazine article.'
+      }
+    ]
+  },
+
+  // BOOK CHAPTERS · Year and DOI identify the chapter preprint. The book has its own link.
+  {
+    id: 'aws-01', type: 'chapter', book: 'aws', chapter: 1, year: 2025,
+    title: 'Introduction to AWS Architecture',
+    authors: paulo, venue: 'AWS Master Class · Authorea Preprints',
+    doi: '10.22541/au.173679843.32142784/v1',
+    sources: [{ title: 'Authorea', url: 'https://www.authorea.com/doi/full/10.22541/au.173679843.32142784/v1' }],
+    versions: [{ title: 'Updated preprint', doi: '10.22541/au.173679843.32142784/v2', url: 'https://doi.org/10.22541/au.173679843.32142784/v2' }],
+    citations: [
+      {
+        year: 2025, lang: 'uk',
+        title: 'Метод забезпечення відмовостійкості мікросервісів у AWS',
+        authors: 'О. В. Ткаченко, І. С. Чепурна',
+        venue: 'Current Directions of Development of Information and Communication Technologies and Control Tools · Conference paper · Kharkiv Polytechnic Institute · p. 44',
+        sources: [
+          { title: 'KhPI', url: 'https://repository.kpi.kharkov.ua/handle/KhPI-Press/94216' },
+          { title: 'PDF', url: 'https://repository.kpi.kharkov.ua/bitstreams/9d048be1-bc6c-4d75-ae1f-ff311ace7b61/download' }
+        ],
+        note: 'Reference 4 gives the version 1 DOI. A separate thesis with the same title cites chapters 5 and 14.'
+      }
+    ]
+  },
+  {
+    id: 'aws-05', type: 'chapter', book: 'aws', chapter: 5, year: 2025,
+    title: 'Security, Identity and Compliance',
+    authors: paulo, venue: 'AWS Master Class · Authorea Preprints',
+    doi: '10.22541/au.173679844.43942646/v1',
+    sources: [{ title: 'Authorea', url: 'https://www.authorea.com/doi/full/10.22541/au.173679844.43942646/v1' }],
+    versions: [{ title: 'Updated preprint', doi: '10.22541/au.173679844.43942646/v2', url: 'https://doi.org/10.22541/au.173679844.43942646/v2' }],
+    citations: [
+      { ...thesis, note: 'Reference 8 cites chapter 5. The same thesis also cites chapter 14.' }
+    ]
+  },
+  {
+    id: 'aws-13', type: 'chapter', book: 'aws', chapter: 13, year: 2025,
+    title: 'Migration and Transfer',
+    authors: paulo, venue: 'AWS Master Class · Authorea Preprints',
+    doi: '10.22541/au.173679848.85679645/v1',
+    sources: [{ title: 'Authorea', url: 'https://www.authorea.com/doi/full/10.22541/au.173679848.85679645/v1' }],
+    versions: [{ title: 'Updated preprint', doi: '10.22541/au.173679848.85679645/v2', url: 'https://doi.org/10.22541/au.173679848.85679645/v2' }],
+    citations: [
+      {
+        year: 2025,
+        title: 'Cross-Platform Cloud Database Interoperability: Using AI to Enable Seamless Data Migration and Integration Across Multi-Cloud Environments',
+        authors: 'MaheshBhai K. Kansara',
+        venue: 'Journal of Novel Research and Innovative Development · 3(2) · pp. 98–113',
+        doi: '10.5281/zenodo.17159597',
+        sources: [
+          { title: 'Zenodo', url: 'https://zenodo.org/records/17159597' },
+          { title: 'PDF', url: 'https://zenodo.org/api/records/17159597/files/Cross-Platform%20Cloud%20Database%20Interoperability%20Using%20AI%20To%20Enable%20Seamless%20Data%20Migration%20And%20Integration%20Across%20Multi-Cloud%20Environments.pdf/content' }
+        ],
+        note: 'Kansara cites chapter 13 in the discussion of AWS Database Migration Service.'
+      }
+    ]
+  },
+  {
+    id: 'aws-14', type: 'chapter', book: 'aws', chapter: 14, year: 2025,
+    title: 'AWS Well-Architected Framework',
+    authors: paulo, venue: 'AWS Master Class · Authorea Preprints',
+    doi: '10.22541/au.173679849.92631174/v1',
+    sources: [{ title: 'Authorea', url: 'https://www.authorea.com/doi/full/10.22541/au.173679849.92631174/v1' }],
+    versions: [{ title: 'Updated preprint', doi: '10.22541/au.173679849.92631174/v2', url: 'https://doi.org/10.22541/au.173679849.92631174/v2' }],
+    citations: [
+      {
+        year: 2026,
+        title: 'NHMAS: Next-Generation Smart Healthcare Monitoring Model Employing AWS and Social IoT Platforms',
+        authors: 'Sukanya Pondavakam, Sushil Kumar Singh, S. Hymavathi, Mangi Reddy Gari Chandudhar Reddy, Bodigutta Lakshmi Prasad, Nellepalli Hariprasad',
+        venue: 'ICWSNUCA · Smart Innovation, Systems and Technologies · 498 · Springer · pp. 29–40',
+        doi: '10.1007/978-3-032-25490-0_3',
+        sources: [{ title: 'Springer', url: 'https://link.springer.com/chapter/10.1007/978-3-032-25490-0_3' }],
+        note: 'The first reference is the Authorea preprint of chapter 14.'
+      },
+      {
+        year: 2025,
+        title: 'Bridging Cloud Convenience and Protocol Transparency: A Hybrid Architecture for Ethereum Node Operations on Amazon Managed Blockchain',
+        authors: 'S. M. Mostaq Hossain, Amani Altarawneh, Maanak Gupta',
+        venue: 'IEEE International Conference on Service-Oriented System Engineering (SOSE) · pp. 129–139',
+        doi: '10.1109/SOSE67019.2025.00020',
+        sources: [{ title: 'IEEE', url: 'https://ieeexplore.ieee.org/document/11126141' }],
+        note: 'Reference 34 cites the framework chapter by title.'
+      },
+      { ...thesis, note: 'Reference 15 cites chapter 14. Reference 8 cites chapter 5.' }
+    ]
+  },
+  {
+    id: 'nlp-01', type: 'chapter', book: 'nlp', chapter: 1, year: 2025,
+    title: 'Introduction to Hugging Face Diffusers Library',
+    authors: paulo, venue: 'Hugging Face Diffusers · Authorea Preprints',
+    doi: '10.22541/au.173627631.17676163/v1',
+    sources: [{ title: 'Authorea', url: 'https://www.authorea.com/doi/full/10.22541/au.173627631.17676163/v1' }],
+    versions: [{ title: 'Updated preprint', doi: '10.22541/au.173627631.17676163/v2', url: 'https://doi.org/10.22541/au.173627631.17676163/v2' }],
+    citations: [
+      {
+        year: 2026,
+        title: 'VeriTrace: A Multitask Disaster Dataset for Real–Fake Verification and Source Tracing',
+        authors: 'Surbhi Madan, Yusuke Yasuda, Junichi Yamagishi',
+        venue: 'IEEE Open Journal of Signal Processing · 7 · pp. 438–446',
+        doi: '10.1109/OJSP.2026.3684389',
+        sources: [{ title: 'IEEE', url: 'https://ieeexplore.ieee.org/document/11481973' }],
+        note: 'Reference 27 identifies chapter 1 by its full title.'
+      }
+    ]
+  },
+  {
+    id: 'nlp-07', type: 'chapter', book: 'nlp', chapter: 7, year: 2025,
+    title: 'Schedulers in Hugging Face Diffusers',
+    authors: paulo, venue: 'Hugging Face Diffusers · Authorea Preprints',
+    doi: '10.22541/au.173627634.49343603/v1',
+    sources: [{ title: 'Authorea', url: 'https://www.authorea.com/doi/full/10.22541/au.173627634.49343603/v1' }],
+    citations: [
+      {
+        year: 2026,
+        title: 'Structured Visual Landscape: Generating Preferred Representations in Biological and Artificial Neural Networks',
+        authors: 'Yusong Zhao, Edgar Y. Walker, Hao Wang, Mi Lu',
+        venue: 'arXiv · Computer Vision and Pattern Recognition · 2611.03597',
+        doi: '10.48550/arXiv.2611.03597',
+        sources: [
+          { title: 'arXiv', url: 'https://arxiv.org/abs/2611.03597' },
+          { title: 'PDF', url: 'https://arxiv.org/pdf/2611.03597' }
+        ],
+        note: 'Reference 31 cites chapter 7 in the discussion of image synthesis.'
+      }
+    ]
+  },
+
+  // MICROSOFT WHITE PAPERS · The role is transcribed from the credits of each document.
+  {
+    id: 'msf-process', type: 'paper', year: 2002,
+    title: 'Microsoft Solutions Framework Process Model v. 3.1',
+    authors: 'MSF Team', venue: 'Microsoft Corporation',
+    role: 'Microsoft lists Paulo Henrique Leocadio as a reviewer on page 2.',
+    doi: '10.6084/m9.figshare.22081106', doiLabel: 'Archive DOI',
+    sources: [{ title: 'PDF · credits', url: papers + 'msf-process-model-v-3-1.pdf#page=2' }],
+    citations: [
+      {
+        year: 2025,
+        title: 'An MDA-based requirements analysis process for service-oriented computing applications',
+        authors: 'Laura Rodriguez-Martinez, Hector Duran-Limon, Francisco Alvarez-Rodriguez, Ricardo Mendoza-González',
+        venue: 'Computer Science and Information Systems · 22(3) · pp. 783–814',
+        doi: '10.2298/CSIS240701031R',
+        sources: [{ title: 'Journal', url: 'https://doiserbia.nb.rs/Article.aspx?ID=1820-02142500031R' }],
+        note: 'Reference 27 names Getchell and colleagues and specifies version 3.1.'
+      },
+      { ...agile, note: 'Reference 4 cites the Process Model. The next entry cites the Team Model.' }
+    ]
+  },
+  {
+    id: 'msf-risk', type: 'paper', year: 2002,
+    title: 'Microsoft Solutions Framework Risk Management Discipline v. 1.1',
+    authors: 'MSF Team', venue: 'Microsoft Corporation',
+    role: 'Microsoft lists Paulo Henrique Leocadio as a reviewer on page 2.',
+    doi: '10.6084/m9.figshare.22081112', doiLabel: 'Archive DOI',
+    sources: [{ title: 'PDF · credits', url: papers + 'msf-risk-management-discipline-v-1-1.pdf#page=2' }],
+    citations: [
+      {
+        year: 2024,
+        title: 'GNSS Simulation in Virtual Word for Trimble Inc',
+        authors: 'Jacob Kyle Klemick, Bernard Otinpong, David Weir',
+        venue: 'CITRENZ 2024 · Poster paper · Dunedin, New Zealand',
+        sources: [{ title: 'PDF', url: 'https://virtualemerge.andrewdevelops.com/Assets/Uploads/ShortPapers/2.pdf' }],
+        note: 'Section 3.2 cites Robin and colleagues (2002). The title follows the spelling on the PDF.'
+      },
+      {
+        year: 2020, lang: 'pt-BR',
+        title: 'Aprendizado organizacional aplicado na gestão de projetos complexos, considerando a governança, ganho de rentabilidade e estilo de gestão',
+        authors: 'Jair da Anunciação de Azevedo Júnior',
+        venue: 'Doctoral thesis · Instituto de Pesquisas Energéticas e Nucleares · Universidade de São Paulo',
+        doi: '10.11606/T.85.2020.tde-06042023-122506',
+        sources: [
+          { title: 'USP', url: 'https://teses.usp.br/teses/disponiveis/85/85131/tde-06042023-122506/pt-br.html' },
+          { title: 'PDF', url: 'https://www.teses.usp.br/teses/disponiveis/85/85131/tde-06042023-122506/publico/2020AzevedoJuniorAprendizado.pdf#page=132' }
+        ],
+        note: 'The bibliography entry under Robin identifies version 1.1 of the 2002 white paper.'
+      },
+      {
+        year: 2007, lang: 'pt-BR',
+        title: 'Um modelo de processo de gestão de riscos para ambientes de múltiplos projetos de desenvolvimento de software',
+        authors: 'Cristine Martins Gomes de Gusmão',
+        venue: 'Doctoral thesis · Centro de Informática · Universidade Federal de Pernambuco',
+        sources: [{ title: 'UFPE PDF', url: 'https://attena.ufpe.br/bitstream/123456789/1999/1/arquivo5594_1.pdf' }],
+        note: 'Section 3.2.6 discusses the MSF risk management discipline and cites Robin and colleagues (2002).'
+      }
+    ]
+  },
+  {
+    id: 'msf-team', type: 'paper', year: 2002,
+    title: 'Microsoft Solutions Framework Team Model v. 3.1',
+    authors: 'MSF Team', venue: 'Microsoft Corporation',
+    role: 'The credits on page 2 list Paulo Henrique Leocadio, Microsoft Consulting Services, Brazil.',
+    doi: '10.6084/m9.figshare.22082381', doiLabel: 'Archive DOI',
+    sources: [{ title: 'PDF · credits', url: papers + 'msf-team-model-v-3-1.pdf#page=2' }],
+    citations: [
+      { ...agile, note: 'Reference 5 cites the Team Model by Haynes and colleagues.' }
+    ]
+  }
+];
+/* ========== END CITATION DATA ========== */
+
+// Presentation. The records above contain text and URLs only.
+const $ = s => document.querySelector(s);
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function svg(tag,attrs) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for (const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+  return node;
+}
+function icon(id) {
+  const node = svg('svg',{class:'icon','aria-hidden':'true'});
+  node.append(svg('use',{href:'#i-'+id}));
+  return node;
+}
+function action(label,cls,handler,glyph) {
+  const b = el('button',cls);
+  b.type = 'button';
+  b.addEventListener('click',handler);
+  if (glyph) {
+    b.append(icon(glyph));
+    b.title = label;
+    b.setAttribute('aria-label',label);
+  } else b.textContent = label;
+  return b;
+}
+function destination(str) {
+  try {
+    const url = new URL(str);
+    return ['https:','http:'].includes(url.protocol) ? url.href : '';
+  } catch { return ''; }
+}
+function link(title,url,cls='source') {
+  const href = destination(url);
+  const a = el(href?'a':'span',cls,title);
+  if (href) {
+    a.href = href;
+    a.rel = 'noopener noreferrer';
+    if (window.top === window.self) a.target = '_blank';
+    a.append(icon('arrow'));
+  }
+  return a;
+}
+function links(array,cls) {
+  const group = el('div',cls);
+  for (const s of array || []) if (s.title && destination(s.url)) group.append(link(s.title,s.url));
+  return group;
+}
+function doiURL(d) { return 'https://doi.org/'+d.trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i,''); }
+let timer;
+async function copy(value,label) {
+  try {
+    await navigator.clipboard.writeText(value);
+    const toast = $('#toast');
+    toast.hidden = false;
+    toast.textContent = label+' copied';
+    clearTimeout(timer);
+    timer = setTimeout(()=>{ toast.hidden = true; },1900);
+  } catch {
+    const box = $('#manual');
+    const input = box.querySelector('input');
+    input.value = value;
+    box.showModal();
+    input.focus();
+    input.select();
+  }
+}
+function cleanURL() {
+  const url = new URL(location.href);
+  url.hash = '';
+  url.search = '';
+  return url;
+}
+function workURL(id) {
+  const url = location.protocol === 'file:' ? new URL('https://zinnia.holdings/paulo-leocadio/paulo-leocadio-research-citations.html') : cleanURL();
+  url.hash = id;
+  return url.href;
+}
+function identifier(record) {
+  const d = el('div','identifier');
+  if (!record.doi) return d;
+  const label = record.doiLabel || 'DOI';
+  d.append(el('span','',label));
+  const code = el('code','',record.doi);
+  if (!record.doiLabel) {
+    const a = link('',doiURL(record.doi),'doi-link');
+    a.prepend(code);
+    d.append(a);
+  } else d.append(code);
+  d.append(action('Copy DOI '+record.doi,'icon-button',()=>copy(record.doi,'DOI'),'copy'));
+  return d;
+}
+function authorList(text) {
+  const p = el('p','authors',text);
+  const list = text.split(/,\s*/);
+  if (list.length>4) {
+    const short = list.slice(0,3).join(', ');
+    const name = el('span','',short);
+    const show = action('','',()=>change(show.getAttribute('aria-expanded')!=='true'));
+    function change(full) {
+      name.textContent = full ? text : short;
+      show.textContent = full ? 'Show fewer' : '+ '+(list.length-3)+' more';
+      show.setAttribute('aria-label',full ? 'Show fewer authors' : 'Show all '+list.length+' authors');
+      show.setAttribute('aria-expanded',String(full));
+    }
+    change(false);
+    p.replaceChildren(name,show);
+  }
+  return p;
+}
+function row(c) {
+  const li = el('div','entry');
+  li.setAttribute('role','listitem');
+  const published = el('time','year',c.year);
+  published.dateTime = String(c.year);
+  const meta = el('div','meta');
+  const heading = el('h3','',c.title);
+  if (c.lang) heading.lang = c.lang;
+  meta.append(heading,authorList(c.authors),el('p','venue',c.venue));
+  if (c.doi) meta.append(link('DOI '+c.doi,doiURL(c.doi),'doi'));
+  const note = el('p',c.note ? 'note' : 'note empty',c.note || '—');
+  if (!c.note) note.setAttribute('aria-label','No additional note');
+  const extra = links(c.sources,'outlinks');
+  if (!extra.childElementCount) extra.append(el('span','venue',c.doi ? 'See DOI' : '—'));
+  li.append(published,meta,note,extra);
+  return li;
+}
+function count(n,singular,plural=singular+'s') { return n+' '+(n===1 ? singular : plural); }
+const types = { all:'All works', article:'Articles', chapter:'Book chapters', paper:'White papers' };
+const labels = { article:'Article', chapter:'Book chapter', paper:'White paper' };
+const closed = new Set();
+function record(w,cs) {
+  const a = el('article','record');
+  a.id = w.id;
+  a.setAttribute('aria-labelledby','h-'+w.id);
+  const h = el('header','record-head');
+  const top = el('div','eyeline');
+  const tag = el('div','kind');
+  const typeTitle = w.chapter ? 'Chapter '+String(w.chapter).padStart(2,'0') : labels[w.type];
+  const date = el('time','',w.year);
+  date.dateTime = String(w.year);
+  tag.append(icon(w.type),typeTitle,date);
+  const controls = el('div','actions');
+  const share = action('Copy link to '+w.title,'icon-button',()=>copy(workURL(w.id),'Link'),'link');
+  const fold = action('','toggle',()=>{ setExpanded(a,closed.has(w.id)); setFoldButton(); });
+  fold.setAttribute('aria-controls','rows-'+w.id);
+  fold.setAttribute('aria-label','Toggle '+count(cs.length,'citation')+' for '+w.title);
+  fold.append(el('span','',count(cs.length,'citation')),icon('down'));
+  controls.append(share,fold);
+  top.append(tag,controls);
+  const title = el('h2','',w.title);
+  title.id = 'h-'+w.id;
+  const by = el('p','byline');
+  by.append(w.authors,el('span','','·'),w.venue);
+  h.append(top,title);
+  if (w.book && books[w.book]) {
+    const b = books[w.book];
+    const info = el('p','book-line');
+    info.append(link(b.title,b.url),b.edition);
+    h.append(info);
+  }
+  h.append(by);
+  if (w.role) h.append(el('p','role',w.role));
+  const line = el('div','line');
+  if (w.doi) line.append(identifier(w));
+  if (w.sources?.length) line.append(links(w.sources,'inline-links'));
+  if (line.childElementCount) h.append(line);
+  for (const v of w.versions || []) {
+    const line = el('div','line version');
+    line.append(link(v.title,v.url),identifier({doi:v.doi,doiLabel:'DOI'}));
+    h.append(line);
+  }
+  const body = el('div','rows');
+  body.id = 'rows-'+w.id;
+  const columns = el('div','colheads');
+  columns.setAttribute('aria-hidden','true');
+  for (const name of ['Year','Citing publication','Citation note','Sources']) columns.append(el('span','',name));
+  const entries = el('div','entries');
+  entries.setAttribute('role','list');
+  entries.setAttribute('aria-label','Publications citing '+w.title);
+  entries.append(...cs.map(row));
+  body.append(columns,entries);
+  a.append(h,body);
+  setExpanded(a,!closed.has(w.id));
+  return a;
+}
+function setExpanded(a,open) {
+  if (open) closed.delete(a.id); else closed.add(a.id);
+  a.querySelector('.rows').hidden = !open;
+  a.querySelector('.toggle').setAttribute('aria-expanded',String(open));
+}
+const cards = $('#cards'), query = $('#query'), foldAll = $('#fold');
+function setFoldButton() {
+  const unfold = cards.childElementCount>0 && [...cards.children].every(a=>closed.has(a.id));
+  foldAll.disabled = !cards.childElementCount;
+  foldAll.setAttribute('aria-controls','cards');
+  foldAll.dataset.open = String(unfold);
+  foldAll.replaceChildren(icon(unfold?'unfold':'fold'),unfold?'Expand all':'Collapse all');
+}
+foldAll.onclick = ()=>{
+  for (const a of cards.children) setExpanded(a,foldAll.dataset.open==='true');
+  setFoldButton();
+};
+function normalized(t) {
+  return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .replace(/https?:\/\/(dx\.)?doi\.org\//g,'').replace(/[–—‐‑]/g,'-').replace(/\s+/g,' ').trim();
+}
+function searchable(r) {
+  const data = [r.year,r.title,r.authors,r.venue,r.role,r.doi,r.note,r.doiLabel,r.key];
+  for (const s of [...(r.sources || []), ...(r.versions || [])]) data.push(s.title,s.doi);
+  return normalized(data.filter(Boolean).join(' '));
+}
+function key(c) {
+  return normalized(c.doi || c.key || [c.title,c.authors,c.venue,c.year].join('|'));
+}
+function distinct(cs) { return new Set(cs.map(key)).size; }
+function totals() {
+  const cs = works.flatMap(w=>w.citations);
+  const years = cs.map(c=>c.year);
+  const stats = $('#stats');
+  for (const [n,label] of [[works.length,'cited works'],[distinct(cs),'citing publications']]) {
+    const s = el('span'); s.append(el('strong','',n),label); stats.append(s);
+  }
+  if (years.length) {
+    const range = el('span');
+    range.className = 'range';
+    range.textContent = Math.min(...years)+'–'+Math.max(...years);
+    stats.append(range);
+  }
+}
+// Keep a short, shareable query string for each book and each filter.
+let type = 'all', book = '';
+const params = new URLSearchParams(location.search);
+const target = () => works.find(w=>w.id===location.hash.slice(1));
+if (!target()) {
+  if (Object.hasOwn(types,params.get('type'))) type = params.get('type');
+  if (Object.hasOwn(books,params.get('book'))) { book = params.get('book'); type='chapter'; }
+  query.value = params.get('q') || '';
+}
+function updateURL() {
+  const url = cleanURL();
+  if (book) url.searchParams.set('book',book);
+  else if (type!=='all') url.searchParams.set('type',type);
+  if (query.value.trim()) url.searchParams.set('q',query.value.trim());
+  try { history.replaceState(null,'',url); } catch { /* Local viewer without URL editing. */ }
+}
+function choose(next,which='') {
+  type=next; book=which; closed.clear();
+  render(true);
+}
+for (const [id,label] of Object.entries(types)) {
+  const button = action(label,'',()=>choose(id));
+  button.dataset.filter = id;
+  button.append(el('span','',works.filter(w=>id==='all'||w.type===id).length));
+  $('#filters').append(button);
+}
+const bookBar = $('#book-filter');
+for (const [id,b] of Object.entries({'':{title:'All books'},...books})) {
+  const button = action(b.title,'',()=>choose('chapter',id));
+  button.dataset.book = id;
+  bookBar.append(button);
+}
+function render(changed=false) {
+  const terms = normalized(query.value).split(' ').filter(Boolean);
+  const rows = [], shown = [];
+  for (const w of works) {
+    if ((type!=='all' && w.type!==type) || (book && w.book!==book)) continue;
+    const { citations } = w;
+    const parent = searchable(w)+' '+normalized([
+      labels[w.type],w.book,books[w.book]?.title,books[w.book]?.edition,
+      w.chapter?'chapter '+w.chapter+' chapter '+String(w.chapter).padStart(2,'0'):''
+    ].join(' '));
+    const childTerms = terms.filter(t=>!parent.includes(t));
+    const cs = citations.filter(c=>{
+      if (!childTerms.length) return true;
+      const haystack = searchable(c);
+      return childTerms.every(t=>haystack.includes(t));
+    }).sort((a,b)=>b.year-a.year);
+    if (cs.length) { rows.push(record(w,cs)); shown.push(...cs); }
+  }
+  cards.replaceChildren(...rows);
+  for (const button of $('#filters').children) button.setAttribute('aria-pressed',String(button.dataset.filter===type));
+  bookBar.hidden = type!=='chapter';
+  for (const button of bookBar.children) button.setAttribute('aria-pressed',String(button.dataset.book===book));
+  const result = rows.length ?
+    count(rows.length,'work')+' · '+count(distinct(shown),'citing publication') :
+    'No matches. Try another author, title or DOI.';
+  $('#found').textContent = result;
+  $('#feedback').hidden = type==='all' && !terms.length;
+  $('#live').textContent = result;
+  setFoldButton();
+  if (changed) updateURL();
+}
+query.oninput = ()=>{ closed.clear(); render(true); };
+$('.reset').onclick = ()=>{ query.value=''; choose('all'); query.focus({preventScroll:true}); };
+function jump() {
+  const w=target();
+  if (!w) return;
+  type='all'; book=''; query.value=''; closed.delete(w.id);
+  render();
+  document.getElementById(w.id).scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',jump);
+let reclose = [], hideAuthors = [];
+window.addEventListener('beforeprint',()=>{
+  reclose = [...document.querySelectorAll('.rows[hidden]')];
+  reclose.forEach(n=>n.hidden=false);
+  hideAuthors = [...document.querySelectorAll('.authors button[aria-expanded=false]')];
+  hideAuthors.forEach(b=>b.click());
+});
+window.addEventListener('afterprint',()=>{
+  reclose.forEach(n=>n.hidden=true);
+  hideAuthors.forEach(b=>b.click());
+});
+if (window.top!==window.self) document.querySelectorAll('nav a[target]').forEach(a=>a.removeAttribute('target'));
+totals();
+$('.toolbar').hidden=false;
+$('#startup').remove();
+render();
+if (target()) jump();
+
+// The open volume is drawn locally. No font, image or graphics library is fetched.
+(function drawVolume(){
+  const art = $('#volume');
+  const leaves = svg('g',{stroke:'url(#leaves)','stroke-linecap':'round','stroke-width':1.12});
+  const dots = svg('g',{});
+  function light(x,y,r) {
+    dots.append(svg('circle',{cx:x,cy:y,r:r*5,fill:'url(#spark)'}),
+                svg('circle',{cx:x,cy:y,r,fill:'#deffac'}));
+  }
+  for (const side of [-1,1]) {
+    const x = d => 270+side*d;
+    const shape = (t,u) => {
+      const k = 1-u, bend = Math.sin(t*Math.PI);
+      const z = (3*k*k*u*(33+17*t)+3*k*u*u*(98+47*t)+(150+85*t)*u*u*u);
+      const y = k*k*k*(144+67*t)+3*k*k*u*(83+65*t)+3*k*u*u*(33+132*t-16*bend)+u*u*u*(31+111*t+19*bend);
+      return [x(z),y];
+    };
+    const path = (fn,count) => Array.from({length:count+1},(_,j)=>
+      (j?'L':'M')+fn(j/count).map(n=>n.toFixed(1)).join(' ')).join('');
+    for (let j=0; j<=31; j++) {
+      const t=j/31;
+      const stroke = svg('path',{d:path(u=>shape(t,u),35),'stroke-opacity':.3+.51*Math.pow(Math.cos(Math.PI*t),2)});
+      if (j===0||j===31) stroke.setAttribute('stroke-width','1.75');
+      leaves.append(stroke);
+    }
+    for (let j=1; j<=20; j++) {
+      const u=j/20;
+      // An even stroke avoids zero-width gradient boxes on the spine.
+      leaves.append(svg('path',{d:path(t=>shape(t,u),25),stroke:'#9dff70','stroke-opacity':j===20?.67:.17,'stroke-width':.8}));
+    }
+    for (let j=0; j<4; j++) {
+      const t=j/3, h=219+5*t;
+      leaves.append(svg('path',{d:'M270 '+h+' Q'+x(87)+' '+(158+3*t)+' '+x(237+4*t)+' '+(151+8*t),
+        stroke:'#98e86d','stroke-opacity':.62-.14*j,'stroke-width':1.6}));
+    }
+    for (const [i,j,r] of (side===1 ? [[3,16,2.8],[12,9,3],[24,15,2.5],[20,5,1.6]] : [[19,18,3],[9,12,2.1],[26,6,2.6],[3,7,1.6]])) {
+      const p=shape(i/31,j/20);
+      const q=[x(Math.abs(270-p[0])+32),Math.max(19,p[1]-57)];
+      art.append(svg('path',{d:'M'+p.join(' ')+' L'+q.join(' '),stroke:'#a3ff7d','stroke-width':.75,'stroke-dasharray':'2 4',opacity:.46}));
+      light(...p,r); light(...q,r*.58);
+    }
+  }
+  art.append(leaves,dots);
+  light(270,144,2.5);
+})();
+</script>
+</body>
+</html>
